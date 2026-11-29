@@ -8,7 +8,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- Monitor
 hl.monitor({
     output   = "",
-    mode     = "1920x1200@144",
+    mode     = "1920x1080@144",
     position = "auto",
     scale    = 1,
 })
@@ -86,6 +86,7 @@ hl.bind(mainMod .. " + A",      hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + D",      hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J",      hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + M",      hl.dsp.exit())
+hl.bind(mainMod .. " + B",	hl.dsp.exec_cmd("firefox"))
 
 -- Waybar & Wallpaper shortcuts
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("~/.config/waybar/launch.sh"))
