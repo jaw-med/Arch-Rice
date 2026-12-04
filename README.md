@@ -1,13 +1,3 @@
-<p align="center">
-  <img src="./images/header.png" alt="Bina's dotfiles" style="width: 100%;">
-</p>
-<div align="left">
-<br>
-  <a href="#packages"><kbd> <br> Packages <br> </kbd></a>&ensp;&ensp;
-  <a href="#showcase"><kbd> <br> Showcase <br> </kbd></a>&ensp;&ensp;
-  <a href="#installation"><kbd> <br> Installation <br> </kbd></a> <br>
-</div>
-
 <h3 align="left">
 Arch-rice forked from LierB
 </h3>
